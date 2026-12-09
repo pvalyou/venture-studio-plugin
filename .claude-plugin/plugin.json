@@ -15,5 +15,8 @@
     "market research",
     "venture capital",
     "israel"
-  ]
+  ],
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://studio.pvalyou.com/privacy"
 }
