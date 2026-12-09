@@ -15,7 +15,7 @@ Support: val@pvalyou.com
 
 The connector is a standard remote MCP server, so it works beyond Claude:
 
-- ChatGPT and Codex: this repository is also an OpenAI plugin package (`plugin.json`, `mcp.json`, `assets/` and `skills/` at the root), the one submitted to the ChatGPT plugin directory. `.claude-plugin/` holds the Claude manifest beside it.
+- ChatGPT and Codex: Venture Studio is submitted to the ChatGPT plugin directory as its own package, with the same connector and skill.
 - Other MCP clients: add a remote MCP server or custom connector with the address https://studio.pvalyou.com/mcp and sign in.
 - The skill in `skills/venture-studio/SKILL.md` uses the open Agent Skills format, so assistants that read skills can load it as is.
 

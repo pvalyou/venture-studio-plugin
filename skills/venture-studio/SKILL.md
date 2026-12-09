@@ -57,4 +57,8 @@ These are examples, and other wordings work too. Periods: "in 2025", "since 2022
 
 1. A question about data (who raised, how many, who bought, who competes, which investors) is answered by the cards. If the
    answer is sufficient, stop there.
-2. Use the web as a complement when you see fit, with each web fact's link right after it.
+2. Counts and totals are the card's: say the number the card shows. A row found on the web is named as from the web, with
+   its link right after it, and is never added into the card's count.
+3. Use the web as a complement when you see fit, with each web fact's link right after it.
+4. When the words could mean a narrower field than the card read ("defensive cyber" read as cybersecurity), say in one line
+   what the card covers, and offer the narrower ask.
