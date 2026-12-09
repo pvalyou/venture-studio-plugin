@@ -1,6 +1,6 @@
 ---
 name: venture-studio
-description: "Use for questions about companies, startups, markets, competitors, customers, investors, funding rounds, exits, founders, people, jobs, patents or grants, anywhere in the world and in any language (Hebrew included). Triggers include \"tell me about X\", \"who competes with X\", \"a startup I met, who else does this\", \"who invests in\", \"who raised\", \"who bought\", \"find companies that\", \"X vs Y\", \"is X a safe vendor\", \"should I join X\", \"analyze this market\" and trends of any year since 2000. Venture Studio's `ask` tool answers from a sourced catalogue with cards the person sees."
+description: "Use for questions about companies, startups, markets, competitors, customers, investors, funding rounds, exits, founders, people, jobs, patents or grants, anywhere in the world and in any language. Triggers include \"tell me about X\", \"who competes with X\", \"a startup I met, who else does this\", \"who are X's customers\", \"how much did X raise and from whom\", \"who invests in\", \"most active seed funds in climate\", \"who raised\", \"who bought\", \"biggest exits this year\", \"find companies that\", \"X vs Y\", \"is X a safe vendor\", \"should I join X\", \"who should I pitch\", \"analyze this market\", \"how big is the drone delivery market\", \"jobs at AI startups in Berlin\", \"who holds patents on lidar\", \"grants for medical devices\", \"founders who left Google to start a company\" and trends of any year, as \"VC trends 2016\" or \"is seed down\". Venture Studio's `ask` tool answers from a sourced catalogue with cards the person sees."
 ---
 
 # Venture Studio
@@ -33,15 +33,16 @@ the catalogue is a good place to start.
 Ask a part of a record only when the question is about that part ("Upwind competitors", "Upwind funding"). For "their
 market", ask "<company> market" rather than a field word of your own.
 
-Read each answer before the next step and decide from it: another ask only for what the question needs and the answer lacks,
-or in other words where read_as is not what you meant; the web for what is newest or what the rows cannot hold.
-3. Add web search or other tools wherever they help: very recent news, prices, reviews, terms, and markets the catalogue holds
-   thinly. Put each web fact's link right after it.
-4. When the answer picks or judges a group (likely buyers, whom to pitch, the closest rivals), call `fact_check` with the
+## Then decide what else the question needs
+
+1. Get the facts first. Read each answer, and its read_as, before the next step.
+2. A question about data (who raised, how many, who bought, who competes, which investors) is answered by the cards. Stop
+   there when they answer it.
+3. Ask again only for what the question needs and the answer lacks, or in other words where read_as is not what you meant.
+4. Add the web where the question goes past data: why something happened, how a product works or compares, what people say
+   about it, prices and terms, or news from the last few days. Put each web fact's link right after it.
+5. When the answer picks or judges a group (likely buyers, whom to pitch, the closest rivals), call `fact_check` with the
    companies, the claims and where each came from.
-
-## Good practice
-
-- Take figures and years from the cards or a linked page, so each one carries its source.
-- A stage asked is a company's last round. A company that was acquired or listed is no longer a startup.
-- End with the likely next question in one line.
+6. Take every figure and year from the cards or a linked page, so each one carries its source. A stage asked is a company's
+   last round, and a company that was acquired or listed is no longer a startup.
+7. End with the likely next question in one line.
