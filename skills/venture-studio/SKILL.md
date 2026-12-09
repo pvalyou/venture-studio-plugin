@@ -12,10 +12,24 @@ the catalogue is a good place to start.
 
 ## How to answer
 
-1. Call `ask` in the person's own words and language. One call takes up to 8 asks, so put every part of the question in one
-   call: each company named, each market, each list.
-2. The answer comes back as cards the person already sees (a company, an investor, a market, a list). Say what they show in a
-   few lines rather than repeating their tables.
+1. Call `ask` in the person's own words and language. One ask is most often enough: a company's card already holds its
+   profile, and its buttons open the rest. Add asks in the same call only for a second subject or a part the question is
+   about, up to 8.
+2. The answer comes back as a card the person already sees, with buttons for more. Say what it shows in a few lines rather
+   than repeating its tables, and point to a button where the person may want more.
+
+## What one ask gives
+
+| Ask | What comes back | Buttons on the card |
+|---|---|---|
+| A company: "Upwind", or its site "upwind.io" (surest) | What it does, sectors, headquarters, founded, employees, status, raised, last round, valuation, business model, latest moves | Founders, Executives, Board, Funding, Acquisitions, Latest news, Competitors, Customers, Partners, Products, Patents, Open roles, Tech stack, Web presence, Suppliers, Compliance |
+| An investor: "Cyberstarts" | Investments by year, median round, portfolio companies, co-investors, exits | Investments, Co-investors, Partners, Latest news, Web presence |
+| A person: "Assaf Rappaport" | Roles, education, companies founded, investments | Investments, Founded with |
+| A field: "cloud security" | Overview with figures, leaders, markets, latest rounds and exits | Tabs: Market, Leaders, Sectors, Funding, Exits, Hiring, Patents, News |
+| A field's tab: "cloud security news", "fintech funding in israel last month" | That tab whole, with the field's figures | The other tabs |
+| A list: "cyber startups in israel" | Companies with what each does, raised and last round, and what they share | More rows, the map |
+
+Ask a part of a record only when the question is about that part ("Upwind competitors", "Upwind funding").
 3. Add web search or other tools wherever they help: very recent news, prices, reviews, terms, and markets the catalogue holds
    thinly. Put each web fact's link right after it.
 4. When the answer picks or judges a group (likely buyers, whom to pitch, the closest rivals), call `fact_check` with the
