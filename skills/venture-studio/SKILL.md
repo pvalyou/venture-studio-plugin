@@ -24,25 +24,37 @@ the catalogue is a good place to start.
 |---|---|---|
 | A company: "Upwind", or its site "upwind.io" (surest) | What it does, sectors, headquarters, founded, employees, status, raised, last round, valuation, business model, latest moves | Founders, Executives, Board, Funding, Acquisitions, Latest news, Competitors, Customers, Partners, Products, Patents, Open roles, Tech stack, Web presence, Suppliers, Compliance, Market |
 | An investor: "Cyberstarts" | Investments by year, median round, portfolio companies, co-investors, exits | Investments, Co-investors, Partners, Latest news, Web presence |
-| A person: "Assaf Rappaport" | Roles, education, companies founded, investments | Investments, Founded with |
-| A company's market: "Upwind market" | The company card opened on its Market part: the market the catalogue placed it in (CNAPP for Upwind), research firms' sizes, growth, the leaders they name, drivers and barriers | The company's other buttons. No Market button means no market placed: ask the market by name |
 | A field: "cloud security" | Overview with figures, leaders, markets, latest rounds and exits | Tabs: Market, Leaders, Sectors, Funding, Exits, Hiring, Patents, News |
 | A field's tab: "cloud security news", "fintech funding in israel last month" | That tab whole, with the field's figures | The other tabs |
 | A list: "cyber startups in israel" | Companies with what each does, raised and last round, and what they share | More rows, the map |
 
-Ask a part of a record only when the question is about that part ("Upwind competitors", "Upwind funding"). For "their
-market", ask "<company> market" rather than a field word of your own.
+## A part of a company
 
-## Then decide what else the question needs
+"<company> <part>" opens that part whole: "Upwind competitors", "Wiz customers", "monday.com founders", "Snyk funding",
+"Upwind market". Parts: founders, executives, board, funding, acquisitions, news, competitors, customers, partners, products,
+patents, jobs, tech stack, web presence, suppliers, compliance, market. Ask a part only when the question is about it.
 
-1. Get the facts first. Read each answer, and its read_as, before the next step.
-2. A question about data (who raised, how many, who bought, who competes, which investors) is answered by the cards. Stop
-   there when they answer it.
-3. Ask again only for what the question needs and the answer lacks, or in other words where read_as is not what you meant.
-4. Add the web where the question goes past data: why something happened, how a product works or compares, what people say
-   about it, prices and terms, or news from the last few days. Put each web fact's link right after it.
-5. When the answer picks or judges a group (likely buyers, whom to pitch, the closest rivals), call `fact_check` with the
-   companies, the claims and where each came from.
-6. Take every figure and year from the cards or a linked page, so each one carries its source. A stage asked is a company's
-   last round, and a company that was acquired or listed is no longer a startup.
-7. End with the likely next question in one line.
+## Filters
+
+Any field, list or tab takes filters in plain words, as many as the question has: a place, a period, a stage, an amount, a
+founding year, a size, a status. Short asks and long ones both work:
+
+- "fintech in germany"
+- "seed rounds in cyber last year"
+- "biggest exits in israel 2025"
+- "ai agents startups founded since 2022"
+- "VCs in climate tech in europe since 2021"
+- "offensive cyber seed funding in israel 2010 to 2015"
+- "cyber startups in israel founded since 2020, series b or later, raised over $50M"
+- "devops exits over $100M in the united states since 2023"
+- "junior data science jobs at ai startups in tel aviv"
+- "grants for medical device startups in israel this year"
+
+Periods: "in 2025", "since 2022", "2010 to 2015", "last year", "this month". Money: "over $100M", "under $10M". Stage: "seed",
+"series a" (that round only), "series b or later". Status: "acquired", "public", "unicorns".
+
+## Then
+
+1. A question about data (who raised, how many, who bought, who competes, which investors) is answered by the cards. If the
+   answer is sufficient, stop there.
+2. Use the web as a complement when you see fit, with each web fact's link right after it.
