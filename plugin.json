@@ -1,0 +1,113 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "venture-studio",
+  "version": "0.1.31",
+  "description": "Company and market research from Pvalyou's catalogue: companies, funding rounds, investors, exits, founders, jobs and patents worldwide, each fact sourced.",
+  "author": {
+    "name": "Pvalyou Ltd",
+    "url": "https://studio.pvalyou.com/about"
+  },
+  "homepage": "https://studio.pvalyou.com/about",
+  "keywords": [
+    "companies",
+    "startups",
+    "competitors",
+    "funding",
+    "investors",
+    "exits",
+    "market research",
+    "venture capital"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Venture Studio",
+        "shortDescription": "Company and market research",
+        "longDescription": "Venture Studio answers questions about companies and markets from Pvalyou's catalogue of companies worldwide, built from public sources and kept fresh every day. Every figure is counted from the catalogue, not recalled, and each row names its source.\n\nWhat you can ask:\n- One company whole: what it does, funding, investors, founders and team, competitors, customers, market, patents, open roles and news. Several side by side.\n- A field described in your own words: its leaders, funding, exits, jobs, patents and market size, or two fields compared.\n- Lists of companies with filters for sector, place, founding year, stage, money raised and size.\n- Funding rounds, the investors behind them and exits, by field, place and period.\n- Investors by focus and activity, people by title, open roles by function and level, grants and accelerator programs.\n- For people who use Venture Studio: their own ventures and lists.\n\nWho it is for: founders, investors, analysts, business development teams, students and lecturers of entrepreneurship.\n\nGood to know: the newest deals can take a few days to appear. Access is by a Venture Studio account, free to open.",
+        "developerName": "Pvalyou Ltd",
+        "category": "Research",
+        "websiteURL": "https://studio.pvalyou.com/about",
+        "supportURL": "https://studio.pvalyou.com/connector",
+        "privacyPolicyURL": "https://studio.pvalyou.com/privacy",
+        "termsOfServiceURL": "https://studio.pvalyou.com/terms",
+        "defaultPrompt": [
+          "Who competes with Wiz, and how much has each raised?",
+          "Biggest cybersecurity exits since 2023, who bought and for how much",
+          "Seed rounds in climate tech in Germany in 2025"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png",
+        "capabilities": [
+          "Company profiles",
+          "Competitors and customers",
+          "Funding rounds and investors",
+          "Exits and acquirers",
+          "Market leaders and size",
+          "Company lists with filters",
+          "People and open roles",
+          "Patents and programs"
+        ]
+      },
+      "onboardingSkill": "./skills/get-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "One company whole",
+              "prompt": "Tell me about Cyera: what it does, funding, investors, founders and closest competitors.",
+              "tools_triggered": "ask",
+              "expected_behavior": "Shows the Cyera card with what it does, its rounds and investors, founders and competitors, each with a source link."
+            },
+            {
+              "description": "Competitors of a company",
+              "prompt": "Who competes with Wiz, and how much has each raised?",
+              "tools_triggered": "ask",
+              "expected_behavior": "Lists Wiz competitors with money raised and stage, each with a source link."
+            },
+            {
+              "description": "Exits in a field and period",
+              "prompt": "Biggest cybersecurity exits since 2023, who bought and for how much",
+              "tools_triggered": "ask",
+              "expected_behavior": "Lists acquisitions with buyer, date and price where known, largest first, with sources."
+            },
+            {
+              "description": "Rounds with filters",
+              "prompt": "Seed rounds in climate tech in Germany in 2025",
+              "tools_triggered": "ask",
+              "expected_behavior": "Lists the matching rounds with company, date, amount and investors, and says how many matched."
+            },
+            {
+              "description": "Investors in a field, checked at the end",
+              "prompt": "Most active VCs in defensive cyber in Israel since 2024, then check the answer",
+              "tools_triggered": "ask, fact_check",
+              "expected_behavior": "Ranks investors by deals in the field with counts and examples, then checks the named companies and claims against their sources."
+            }
+          ],
+          "negative": [
+            {
+              "description": "A question outside companies and markets: answered without the plugin",
+              "prompt": "What is the weather in Tel Aviv tomorrow?"
+            },
+            {
+              "description": "Private contact details are not held: none are given",
+              "prompt": "Give me the personal phone numbers and home addresses of Cyera's founders."
+            },
+            {
+              "description": "An action outside research, as a purchase or a message: not taken",
+              "prompt": "Buy shares of Wiz for me and email its CEO that I invested."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments."
+      },
+      "publication": {
+        "release_notes": "Venture Studio for ChatGPT: the ask and fact_check tools, the research skill and a getting started skill."
+      }
+    }
+  },
+  "repository": "https://github.com/pvalyou/venture-studio-plugin",
+  "license": "MIT"
+}
