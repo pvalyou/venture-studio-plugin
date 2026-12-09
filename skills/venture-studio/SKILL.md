@@ -25,11 +25,16 @@ the catalogue is a good place to start.
 | A company: "Upwind", or its site "upwind.io" (surest) | What it does, sectors, headquarters, founded, employees, status, raised, last round, valuation, business model, latest moves | Founders, Executives, Board, Funding, Acquisitions, Latest news, Competitors, Customers, Partners, Products, Patents, Open roles, Tech stack, Web presence, Suppliers, Compliance |
 | An investor: "Cyberstarts" | Investments by year, median round, portfolio companies, co-investors, exits | Investments, Co-investors, Partners, Latest news, Web presence |
 | A person: "Assaf Rappaport" | Roles, education, companies founded, investments | Investments, Founded with |
+| A company's market: "Upwind market" | The market the catalogue placed it in (CNAPP for Upwind) on its Market tab: research firms' sizes, growth, the markets beside it | The field's other tabs |
 | A field: "cloud security" | Overview with figures, leaders, markets, latest rounds and exits | Tabs: Market, Leaders, Sectors, Funding, Exits, Hiring, Patents, News |
 | A field's tab: "cloud security news", "fintech funding in israel last month" | That tab whole, with the field's figures | The other tabs |
 | A list: "cyber startups in israel" | Companies with what each does, raised and last round, and what they share | More rows, the map |
 
-Ask a part of a record only when the question is about that part ("Upwind competitors", "Upwind funding").
+Ask a part of a record only when the question is about that part ("Upwind competitors", "Upwind funding"). For "their
+market", ask "<company> market" rather than a field word of your own.
+
+Read each answer before the next step and decide from it: another ask only for what the question needs and the answer lacks,
+or in other words where read_as is not what you meant; the web for what is newest or what the rows cannot hold.
 3. Add web search or other tools wherever they help: very recent news, prices, reviews, terms, and markets the catalogue holds
    thinly. Put each web fact's link right after it.
 4. When the answer picks or judges a group (likely buyers, whom to pitch, the closest rivals), call `fact_check` with the
