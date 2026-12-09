@@ -50,7 +50,7 @@ founding year, a size, a status. Short asks and long ones both work:
 - "junior data science jobs at ai startups in tel aviv"
 - "grants for medical device startups in israel this year"
 
-Periods: "in 2025", "since 2022", "2010 to 2015", "last year", "this month". Money: "over $100M", "under $10M". Stage: "seed",
+These are examples, and other wordings work too. Periods: "in 2025", "since 2022", "2010 to 2015", "last year", "this month". Money: "over $100M", "under $10M". Stage: "seed",
 "series a" (that round only), "series b or later". Status: "acquired", "public", "unicorns".
 
 ## Then
