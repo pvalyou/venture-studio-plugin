@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "venture-studio",
-  "version": "0.1.31",
+  "version": "0.1.32",
   "description": "Company and market research from Pvalyou's catalogue: companies, funding rounds, investors, exits, founders, jobs and patents worldwide, each fact sourced.",
   "author": {
     "name": "Pvalyou Ltd",
@@ -23,9 +23,9 @@
       "interface": {
         "displayName": "Venture Studio",
         "shortDescription": "Company and market research",
-        "longDescription": "Venture Studio answers questions about companies and markets from Pvalyou's catalogue of companies worldwide, built from public sources and kept fresh every day. Every figure is counted from the catalogue, not recalled, and each row names its source.\n\nWhat you can ask:\n- One company whole: what it does, funding, investors, founders and team, competitors, customers, market, patents, open roles and news. Several side by side.\n- A field described in your own words: its leaders, funding, exits, jobs, patents and market size, or two fields compared.\n- Lists of companies with filters for sector, place, founding year, stage, money raised and size.\n- Funding rounds, the investors behind them and exits, by field, place and period.\n- Investors by focus and activity, people by title, open roles by function and level, grants and accelerator programs.\n- For people who use Venture Studio: their own ventures and lists.\n\nWho it is for: founders, investors, analysts, business development teams, students and lecturers of entrepreneurship.\n\nGood to know: the newest deals can take a few days to appear. Access is by a Venture Studio account, free to open.",
+        "longDescription": "Venture Studio answers questions about companies and markets from Pvalyou's catalogue of companies worldwide, built from public sources and kept fresh every day. Every figure is counted from the catalogue, not recalled, and each row names its source.\n\nWhat you can ask:\n- One company whole: what it does, funding, investors, founders and team, competitors, customers, market, patents, open roles and news. Several side by side.\n- A field described in your own words: its leaders, funding, exits, jobs, patents and market size, or two fields compared.\n- Lists of companies with filters for sector, place, founding year, stage, money raised and size.\n- Funding rounds, the investors behind them and exits, by field, place and period.\n- Investors by focus and activity, people by title, open roles by function and level, grants and accelerator programs.\n- For people who use Venture Studio: their own ventures and lists.\n\nWho it is for: founders, investors, analysts, business development teams, students and lecturers of entrepreneurship.\n\nGood to know: the newest deals can take a few days to appear. Access is by a Venture Studio account.",
         "developerName": "Pvalyou Ltd",
-        "category": "Research",
+        "category": "Data & Analytics",
         "websiteURL": "https://studio.pvalyou.com/about",
         "supportURL": "https://studio.pvalyou.com/connector",
         "privacyPolicyURL": "https://studio.pvalyou.com/privacy",
