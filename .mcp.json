@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "venture-studio": { "type": "http", "url": "https://studio.pvalyou.com/mcp" }
+  }
+}

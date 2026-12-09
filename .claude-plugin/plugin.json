@@ -1,0 +1,19 @@
+{
+  "name": "venture-studio",
+  "version": "0.1.22",
+  "description": "Venture Studio by Pvalyou: companies, markets, competitors, investors, funding, exits, founders, jobs and patents, worldwide, with cards and lists drawn under the answer.",
+  "author": {
+    "name": "Pvalyou"
+  },
+  "homepage": "https://studio.pvalyou.com",
+  "keywords": [
+    "startups",
+    "companies",
+    "competitors",
+    "investors",
+    "funding",
+    "market research",
+    "venture capital",
+    "israel"
+  ]
+}
