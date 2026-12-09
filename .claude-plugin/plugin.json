@@ -1,7 +1,7 @@
 {
   "name": "venture-studio",
-  "version": "0.1.22",
-  "description": "Venture Studio by Pvalyou: companies, markets, competitors, investors, funding, exits, founders, jobs and patents, worldwide, with cards and lists drawn under the answer.",
+  "version": "0.1.23",
+  "description": "Startup and company intelligence in plain words: companies, markets, investors, rounds, exits, founders, jobs and patents worldwide, each fact sourced.",
   "author": {
     "name": "Pvalyou"
   },
@@ -12,11 +12,16 @@
     "competitors",
     "investors",
     "funding",
+    "exits",
     "market research",
-    "venture capital",
-    "israel"
+    "venture capital"
   ],
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://studio.pvalyou.com/privacy"
+  "privacyPolicyUrl": "https://studio.pvalyou.com/privacy",
+  "displayName": "Venture Studio",
+  "supportUrl": "mailto:val@pvalyou.com",
+  "repository": "https://github.com/pvalyou/venture-studio-plugin",
+  "documentationUrl": "https://studio.pvalyou.com/connector",
+  "termsOfServiceUrl": "https://studio.pvalyou.com/terms"
 }

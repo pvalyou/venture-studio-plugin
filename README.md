@@ -10,3 +10,10 @@ The plugin adds two things:
 You sign in with a free Venture Studio account when you first connect. What the connector reads and keeps is described at https://studio.pvalyou.com/connector, and the privacy policy is at https://studio.pvalyou.com/privacy.
 
 Support: val@pvalyou.com
+
+## Other assistants
+
+The connector is a standard remote MCP server, so it works beyond Claude:
+
+- ChatGPT and other MCP clients: add a remote MCP server or custom connector with the address https://studio.pvalyou.com/mcp and sign in.
+- The skill in `skills/venture-studio/SKILL.md` uses the open Agent Skills format, so assistants that read skills can load it as is.
