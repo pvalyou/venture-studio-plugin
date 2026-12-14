@@ -1,6 +1,6 @@
 ---
 name: venture-studio
-description: "Use for questions about companies, startups, markets, competitors, customers, investors, funding rounds, exits, founders, people, jobs, patents or grants, anywhere in the world and in any language. Triggers include \"tell me about X\", \"who competes with X\", \"a startup I met, who else does this\", \"who are X's customers\", \"how much did X raise and from whom\", \"who invests in\", \"most active seed funds in climate\", \"who raised\", \"who bought\", \"biggest exits this year\", \"find companies that\", \"X vs Y\", \"is X a safe vendor\", \"should I join X\", \"who should I pitch\", \"analyze this market\", \"how big is the drone delivery market\", \"jobs at AI startups in Berlin\", \"who holds patents on lidar\", \"grants for medical devices\", \"founders who left Google to start a company\" and trends of any year, as \"VC trends 2016\" or \"is seed down\". Venture Studio's `ask` tool answers from a sourced catalogue with cards the person sees."
+description: "Use for questions about companies, startups, markets, competitors, customers, investors, funding rounds, exits, founders, people, jobs, patents or grants, anywhere in the world and in any language. Triggers include \"tell me about X\", \"who competes with X\", \"a startup I met, who else does this\", \"who are X's customers\", \"how much did X raise and from whom\", \"who invests in\", \"most active seed funds in climate\", \"who raised\", \"who bought\", \"biggest exits this year\", \"find companies that\", \"X vs Y\", \"is X a safe vendor\", \"should I join X\", \"who should I pitch\", \"analyze this market\", \"how big is the drone delivery market\", \"jobs at AI startups in Berlin\", \"who holds patents on lidar\", \"grants for medical devices\", \"founders who left Google to start a company\" and trends of any year, as \"VC trends 2016\" or \"is seed down\". Venture Studio's ask tool answers from a sourced catalogue with cards the person sees."
 ---
 
 # Venture Studio
@@ -12,7 +12,7 @@ the catalogue is a good place to start.
 
 ## How to answer
 
-1. Call `ask` in the person's own words and language. One ask is most often enough: a company's card already holds its
+1. Call the ask tool in the person's own words and language. One ask is most often enough: a company's card already holds its
    profile, and its buttons open the rest. Add asks in the same call only for a second subject or a part the question is
    about, up to 8.
 2. The answer comes back as a card the person already sees, with buttons for more. Say what it shows in a few lines rather
@@ -22,7 +22,7 @@ the catalogue is a good place to start.
 
 | Ask | What comes back | Buttons on the card |
 |---|---|---|
-| A company: "Upwind", or its site "upwind.io" (surest) | What it does, sectors, headquarters, founded, employees, status, raised, last round, valuation, business model, latest moves | Founders, Executives, Board, Funding, Acquisitions, Latest news, Competitors, Customers, Partners, Products, Patents, Open roles, Tech stack, Web presence, Suppliers, Compliance, Market |
+| A company: "Upwind", or its website address (surest) | What it does, sectors, headquarters, founded, employees, status, raised, last round, valuation, business model, latest moves | Founders, Executives, Board, Funding, Acquisitions, Latest news, Competitors, Customers, Partners, Products, Patents, Open roles, Tech stack, Web presence, Suppliers, Compliance, Market |
 | An investor: "Cyberstarts" | Investments by year, median round, portfolio companies, co-investors, exits | Investments, Co-investors, Partners, Latest news, Web presence |
 | A field: "cloud security" | Overview with figures, leaders, markets, latest rounds and exits | Tabs: Market, Leaders, Sectors, Funding, Exits, Hiring, Patents, News |
 | A field's tab: "cloud security news", "fintech funding in israel last month" | That tab whole, with the field's figures | The other tabs |
@@ -30,7 +30,7 @@ the catalogue is a good place to start.
 
 ## A part of a company
 
-"<company> <part>" opens that part whole: "Upwind competitors", "Wiz customers", "monday.com founders", "Snyk funding",
+A company's name followed by a part opens that part whole: "Upwind competitors", "Wiz customers", "Lemonade founders", "Snyk funding",
 "Upwind market". Parts: founders, executives, board, funding, acquisitions, news, competitors, customers, partners, products,
 patents, jobs, tech stack, web presence, suppliers, compliance, market. Ask a part only when the question is about it.
 
@@ -45,12 +45,12 @@ founding year, a size, a status. Short asks and long ones both work:
 - "ai agents startups founded since 2022"
 - "VCs in climate tech in europe since 2021"
 - "offensive cyber seed funding in israel 2010 to 2015"
-- "cyber startups in israel founded since 2020, series b or later, raised over $50M"
-- "devops exits over $100M in the united states since 2023"
+- "cyber startups in israel founded since 2020, series b or later, raised over 50M"
+- "devops exits over 100M in the united states since 2023"
 - "junior data science jobs at ai startups in tel aviv"
 - "grants for medical device startups in israel this year"
 
-These are examples, and other wordings work too. Periods: "in 2025", "since 2022", "2010 to 2015", "last year", "this month". Money: "over $100M", "under $10M". Stage: "seed",
+These are examples, and other wordings work too. Periods: "in 2025", "since 2022", "2010 to 2015", "last year", "this month". Money: "over 100M", "under 10M". Stage: "seed",
 "series a" (that round only), "series b or later". Status: "acquired", "public", "unicorns".
 
 ## Then
