@@ -22,17 +22,20 @@ the catalogue is a good place to start.
 
 | Ask | What comes back | Buttons on the card |
 |---|---|---|
-| A company: "Upwind", or its website address (surest) | What it does, sectors, headquarters, founded, employees, status, raised, last round, valuation, business model, latest moves | Founders, Executives, Board, Funding, Acquisitions, Latest news, Competitors, Customers, Partners, Products, Patents, Open roles, Tech stack, Web presence, Suppliers, Compliance, Market |
+| A company: "Upwind", or its website address (surest) | What it does, sectors, headquarters, founded, employees, status, raised, every funding round with its investors, valuation, founders, acquisitions, business model, latest moves | Founders, Executives, Board, Funding, Acquisitions, Latest news, Competitors, Customers, Partners, Products, Patents, Open roles, Tech stack, Web presence, Suppliers, Compliance, Market |
 | An investor: "Cyberstarts" | Investments by year, median round, portfolio companies, co-investors, exits | Investments, Co-investors, Partners, Latest news, Web presence |
 | A field: "cloud security" | Overview with figures, leaders, markets, latest rounds and exits | Tabs: Market, Leaders, Sectors, Funding, Exits, Hiring, Patents, News |
 | A field's tab: "cloud security news", "fintech funding in israel last month" | That tab whole, with the field's figures | The other tabs |
 | A list: "cyber startups in israel" | Companies with what each does, raised and last round, and what they share | More rows, the map |
+| A count of a kind of buyer: "how many hospitals in israel", "how many dentists in germany" | The official count by country and year, who sells to them most, what they are sold, the customers most named | Country, related kinds |
 
 ## A part of a company
 
 A company's name followed by a part opens that part whole: "Upwind competitors", "Wiz customers", "Lemonade founders", "Snyk funding",
 "Upwind market". Parts: founders, executives, board, funding, acquisitions, news, competitors, customers, partners, products,
 patents, jobs, tech stack, web presence, suppliers, compliance, market. Ask a part only when the question is about it.
+"Tell me about Upwind" is "Upwind" alone: its rounds, founders, acquisitions and latest moves come with it, and the
+card's buttons open the rest. A part asked beside the company's name comes back with that part only, the rest said once.
 
 ## Filters
 
@@ -57,7 +60,8 @@ These are examples, and other wordings work too. Periods: "in 2025", "since 2022
 
 1. A question about data (who raised, how many, who bought, who competes, which investors) is answered by the cards. If the
    answer is sufficient, stop there.
-2. Counts and totals are the card's: say the number the card shows. A row found on the web is named as from the web, with
+2. Counts and totals are the card's: say the number the card shows. A count from several sources shows each source's figure and what it counts: say the spread and what each counts,
+   never one number of your own. A row found on the web is named as from the web, with
    its link right after it, and is never added into the card's count.
 3. Use the web as a complement when you see fit, with each web fact's link right after it.
 4. When the words could mean a narrower field than the card read ("defensive cyber" read as cybersecurity), say in one line
