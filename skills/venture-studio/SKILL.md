@@ -23,7 +23,7 @@ the catalogue is a good place to start.
 | Ask | What comes back | Buttons on the card |
 |---|---|---|
 | A company: "Upwind", or its website address (surest) | What it does, sectors, headquarters, founded, employees, status, raised, every funding round with its investors, valuation, founders, acquisitions, business model, latest moves | Founders, Executives, Board, Funding, Acquisitions, Latest news, Competitors, Customers, Partners, Products, Patents, Open roles, Tech stack, Web presence, Suppliers, Compliance, Market |
-| An investor: "Cyberstarts" | Investments by year, median round, portfolio companies, co-investors, exits | Investments, Co-investors, Partners, Latest news, Web presence |
+| An investor: "Cyberstarts" | Investments by year, median round, portfolio companies, co-investors, exits | Investments, Co-investors, Funds, Partners, Latest news, Web presence |
 | A field: "cloud security" | Overview with figures, leaders, markets, latest rounds and exits | Tabs: Market, Leaders, Sectors, Funding, Exits, Hiring, Patents, News |
 | A field's tab: "cloud security news", "fintech funding in israel last month" | That tab whole, with the field's figures | The other tabs |
 | A list: "cyber startups in israel" | Companies with what each does, raised and last round, and what they share | More rows, the map |
@@ -50,11 +50,27 @@ founding year, a size, a status. Short asks and long ones both work:
 - "offensive cyber seed funding in israel 2010 to 2015"
 - "cyber startups in israel founded since 2020, series b or later, raised over 50M"
 - "devops exits over 100M in the united states since 2023"
-- "junior data science jobs at ai startups in tel aviv"
+- "junior data science jobs at ai startups in tel aviv", "internships in haifa", "student jobs with python in tel aviv"
+- "israeli vcs that raised a new fund since 2025", "israeli vcs with a fund over 200 million"
+- "israeli founders in new york", "accelerators in israel that take no equity"
 - "grants for medical device startups in israel this year"
 
 These are examples, and other wordings work too. Periods: "in 2025", "since 2022", "2010 to 2015", "last year", "this month". Money: "over 100M", "under 10M". Stage: "seed",
 "series a" (that round only), "series b or later". Status: "acquired", "public", "unicorns".
+
+A question with several conditions can also be asked as a form, a table and its filters, which the ask tool's input lists. What no
+filter took comes back as words_not_used: say it in one line, as the rows are not narrowed by it.
+
+## A claim from outside
+
+The fact_check tool is for what did not come from the ask tool: an article, a web page, a text the person pasted, or two sources that disagree.
+It takes the company with each claim (money raised, last round, valuation, status, buyer, sale price and date, founders, CEO, employees,
+country, year founded) and its page where there is one, and says of each whether it is confirmed, outdated and until when it was true,
+contradicted, or not held. A fact given with two sides, each its value and its page, comes back with the more reliable one and why.
+
+- What the ask tool returned is the record itself, so it needs no check.
+- "Outdated" is worth saying with its month: "independent until March 2026".
+- "Not held" and "beyond the record" mean the record may be behind. A page of the day settles it.
 
 ## Then
 
