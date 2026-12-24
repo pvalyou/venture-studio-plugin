@@ -1,6 +1,6 @@
 ---
 name: venture-studio
-description: "Use for questions about companies, startups, markets, competitors, customers, investors, funding rounds, exits, founders, people, jobs, patents or grants, anywhere in the world and in any language. Triggers include \"tell me about X\", \"who competes with X\", \"a startup I met, who else does this\", \"who are X's customers\", \"how much did X raise and from whom\", \"who invests in\", \"most active seed funds in climate\", \"who raised\", \"who bought\", \"biggest exits this year\", \"find companies that\", \"X vs Y\", \"is X a safe vendor\", \"should I join X\", \"who should I pitch\", \"analyze this market\", \"how big is the drone delivery market\", \"jobs at AI startups in Berlin\", \"who holds patents on lidar\", \"grants for medical devices\", \"founders who left Google to start a company\" and trends of any year, as \"VC trends 2016\" or \"is seed down\". Venture Studio's ask tool answers from a sourced catalogue with cards the person sees."
+description: "Use for questions about companies, startups, markets, competitors, customers, investors, funding rounds, exits, founders, people, jobs, patents or grants, anywhere in the world and in any language. Triggers include \"tell me about X\", \"who competes with X\", \"a startup I met, who else does this\", \"who are X's customers\", \"how much did X raise and from whom\", \"who invests in\", \"most active seed funds in climate\", \"who raised\", \"who bought\", \"biggest exits this year\", \"find companies that\", \"X vs Y\", \"how is X different from Y\", \"has anyone tried this idea\", \"is X a safe vendor\", \"should I join X\", \"who should I pitch\", \"analyze this market\", \"how big is the drone delivery market\", \"jobs at AI startups in Berlin\", \"who holds patents on lidar\", \"grants for medical devices\", \"founders who left Google to start a company\" and trends of any year, as \"VC trends 2016\" or \"is seed down\". Venture Studio's ask tool answers from a sourced catalogue with cards the person sees."
 ---
 
 # Venture Studio
@@ -28,6 +28,19 @@ the catalogue is a good place to start.
 | A field's tab: "cloud security news", "fintech funding in israel last month" | That tab whole, with the field's figures | The other tabs |
 | A list: "cyber startups in israel" | Companies with what each does, raised and last round, and what they share | More rows, the map |
 | A count of a kind of buyer: "how many hospitals in israel", "how many dentists in germany" | The official count by country and year, who sells to them most, what they are sold, the customers most named | Country, related kinds |
+
+## Questions that name no database
+
+Some questions are about companies without sounding like a search. What each becomes:
+
+| The person says | Asks that help |
+|---|---|
+| An idea of their own: "we want to let students sell used textbooks to each other" | "used textbook marketplace startups" for who does it, "textbook marketplace startups that shut down" for who tried |
+| "What is the difference between what Gong does and what Chorus did?" | the two side by side, "Gong vs" and the site of Chorus: a name that others share is said by its site |
+| "Main competitors of Too Good To Go", also where the names are well known | "Too Good To Go competitors": the list comes with money raised and what changed lately, as a rival that was bought |
+| "I have an interview at Armis next week" | "Armis" and "Armis competitors" |
+| "What can I earn as a product manager at Wiz?" | "Wiz open roles". Salaries are not held, so the figure itself comes from elsewhere |
+| "Is Lemonade still growing?" | "Lemonade", "Lemonade news" |
 
 ## A part of a company
 
