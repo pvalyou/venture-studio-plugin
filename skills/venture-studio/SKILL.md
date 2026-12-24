@@ -71,8 +71,8 @@ founding year, a size, a status. Short asks and long ones both work:
 These are examples, and other wordings work too. Periods: "in 2025", "since 2022", "2010 to 2015", "last year", "this month". Money: "over 100M", "under 10M". Stage: "seed",
 "series a" (that round only), "series b or later". Status: "acquired", "public", "unicorns".
 
-A question with several conditions can also be asked as a form, a table and its filters, which the ask tool's input lists. What no
-filter took comes back as words_not_used: say it in one line, as the rows are not narrowed by it.
+A question with several conditions is asked in the same plain words, or as the ask tool's input describes. What no filter
+took comes back as words_not_used: say it in one line, as the rows are not narrowed by it.
 
 ## A claim from outside
 
